@@ -8,7 +8,7 @@ The shared visual language for Krovix Team products, extracted from [Event Studi
 
 - **8 themes:** Gilded, Sapphire, Obsidian, Emerald, Crimson, Arctic, Classic and Light.
 - **52 foundational tokens** for typography, surfaces, accents, status, radii, shadows and artwork; each theme's inherited values are exported as JSON.
-- **40 line icons**, two language flags, bundled font files with their OFL notice, original Krovix marks and three background artworks.
+- **40 line icons**, two language flags, bundled font files with their OFL notice, Brand Kit v1.0 Krovix marks and three background artworks.
 - Scoped buttons, chips, badges, forms, cards, tables, navigation, panels, progress and metrics; optional HUD, results, device and Event Studio patterns.
 - Native DOM component helpers, isolated per-container theme switching, derived color overrides and an interactive visual catalog.
 
@@ -62,6 +62,12 @@ All control and panel styles are scoped beneath `.krovix`. Tokens live on that c
 | `preview/` | Interactive visual reference |
 | `SOURCE.json` | Original commit, file paths and SHA-256 provenance |
 
+## Brand Kit v1.0
+
+Version 0.2.0 integrates the supplied KROVIX brand kit: primary and monochrome logos, horizontal lockup, icons, favicon, approved concept, brand board and PDF guide. [Brand usage](docs/brand.md) describes the asset choices and compatibility paths. All 23 supplied files are bundled unchanged in `assets/brand/`; [`tokens/brand.json`](tokens/brand.json) records their hashes, palette references and aliases, and is exported as `@krovix/design-system/brand.json`.
+
+The kit already matches Gilded, so theme colors and bundled typography remain unchanged. SVG and icon exports are geometric reconstructions, not exact traces of the approved raster.
+
 ## Command Deck
 
 Optional game-interface primitives provide a cut-corner shell, horizontal command navigation, instrument cluster, operational panels, rosters, timelines, empty states and native dialog styling. Import `@krovix/design-system/command-deck.css` after the base styles. Native motion is available from `@krovix/design-system/motion`. The interactive catalog includes English and Arabic examples with live theme switching and reduced-motion support. See [Game interfaces](docs/game-interface.md) and [Motion](docs/motion-system.md).
@@ -76,11 +82,11 @@ npm pack --dry-run
 
 CI performs the same checks. The tests cover theme switching, override cleanup, container isolation, invalid inputs and asset paths. The asset check validates registries, token references and local CSS URLs.
 
-With the preview running, open `http://127.0.0.1:8766/tests/browser.html` for nine native-browser integration checks covering DOM safety, accessible controls, isolated CSS and computed theme styling.
+With the preview running, open `http://127.0.0.1:8766/tests/browser.html` for twelve native-browser integration checks covering DOM safety, accessible controls, isolated CSS and computed theme styling.
 
 ## Source and ownership
 
-Extracted from commit [`2ae9ae08f19bbf833e7e1e8153a14d510fb7987e`](https://github.com/vzjRR/battle-royal-five-m/tree/2ae9ae08f19bbf833e7e1e8153a14d510fb7987e) on 4 October 2026. Original token values, icon geometry, font binaries and brand artwork are preserved. See [Extraction notes](docs/extraction.md) for transformations and the source file mapping.
+Extracted from commit [`2ae9ae08f19bbf833e7e1e8153a14d510fb7987e`](https://github.com/vzjRR/battle-royal-five-m/tree/2ae9ae08f19bbf833e7e1e8153a14d510fb7987e) on 4 October 2026. Original token values, UI icon geometry and font binaries are preserved. Brand artwork was updated from the supplied Brand Kit v1.0 in version 0.2.0; the original extraction provenance remains in `SOURCE.json`. See [Extraction notes](docs/extraction.md) for transformations and the source file mapping.
 
 Copyright © 2026 Krovix Team. Public visibility does not grant an open-source license to the code or brand assets. This extraction does not relicense the original material. Its existing [draft source notice](notices/EVENT-STUDIO-LICENSE.md) is preserved for provenance, not introduced as a new design-system license. Fonts retain their separate [SIL Open Font License](assets/fonts/OFL.txt).
 

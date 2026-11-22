@@ -1,4 +1,4 @@
-// Theme metadata extracted from Event Studio; paths relative to the package root.
+// Theme metadata from Event Studio with Brand Kit v1.0 marks; paths relative to the package root.
 export const themes = Object.freeze([
   {
     "id": "krovix-gilded",
@@ -6,7 +6,7 @@ export const themes = Object.freeze([
     "file": "krovix-gilded",
     "shape": "round",
     "title": "metal",
-    "logo": "assets/krovix-mark.png",
+    "logo": "assets/brand/krovix-icon-transparent.png",
     "art": "assets/art/gilded.svg",
     "preview": [
       "#05080F",
@@ -21,7 +21,7 @@ export const themes = Object.freeze([
     "file": "krovix-sapphire",
     "shape": "round",
     "title": "plain",
-    "logo": "assets/krovix-badge.png",
+    "logo": "assets/brand/krovix-icon-dark.png",
     "art": "assets/art/sapphire.svg",
     "preview": [
       "#06142B",
@@ -36,7 +36,7 @@ export const themes = Object.freeze([
     "file": "krovix-obsidian",
     "shape": "cut",
     "title": "plain",
-    "logo": "assets/krovix-mark.png",
+    "logo": "assets/brand/krovix-icon-transparent.png",
     "art": "assets/art/grid.svg",
     "preview": [
       "#05070A",
@@ -51,7 +51,7 @@ export const themes = Object.freeze([
     "file": "krovix-emerald",
     "shape": "round",
     "title": "metal",
-    "logo": "assets/krovix-mark.png",
+    "logo": "assets/brand/krovix-icon-transparent.png",
     "art": "assets/art/gilded.svg",
     "preview": [
       "#04100C",
@@ -66,7 +66,7 @@ export const themes = Object.freeze([
     "file": "krovix-crimson",
     "shape": "cut",
     "title": "plain",
-    "logo": "assets/krovix-mark.png",
+    "logo": "assets/brand/krovix-icon-transparent.png",
     "art": "assets/art/grid.svg",
     "preview": [
       "#0C0507",
@@ -81,7 +81,7 @@ export const themes = Object.freeze([
     "file": "krovix-arctic",
     "shape": "round",
     "title": "plain",
-    "logo": "assets/krovix-badge.png",
+    "logo": "assets/brand/krovix-icon-dark.png",
     "art": "assets/art/sapphire.svg",
     "preview": [
       "#EEF3F8",

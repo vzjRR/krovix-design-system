@@ -2,6 +2,7 @@ import { readFile, readdir, access } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import { themes, ICON_NAMES } from '../src/index.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -38,4 +39,20 @@ async function inspect(dir) {
 }
 await inspect(path.join(root, 'src'));
 await inspect(path.join(root, 'assets'));
+const brand = JSON.parse(await readFile(path.join(root, 'tokens/brand.json'), 'utf8'));
+assert.equal(brand.assets.length, 23);
+const supplied = new Set(brand.assets.map(asset => asset.path));
+for (const asset of brand.assets) {
+    const bytes = await readFile(path.join(root, asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.sha256, `Changed supplied asset: ${asset.path}`);
+}
+for (const [alias, original] of Object.entries(brand.compatibilityAliases)) {
+    assert.ok(supplied.has(original), `Unknown brand alias target: ${original}`);
+    assert.deepEqual(await readFile(path.join(root, alias)), await readFile(path.join(root, original)), `Outdated brand alias: ${alias}`);
+}
+for (const { hex, theme, token } of Object.values(brand.palette)) {
+    assert.ok(tokens.themes[theme][token].toLowerCase().includes(hex), `Brand palette differs from ${theme} ${token}`);
+}
+for (const theme of themes.filter(theme => theme.logo)) assert.ok(supplied.has(theme.logo), `Theme uses an outdated mark: ${theme.id}`);
 console.log(`Validated ${themes.length} themes, ${Object.keys(tokens.base).length} base tokens, ${ICON_NAMES.length} icons and local CSS assets.`);
+console.log(`Validated ${brand.assets.length} supplied brand files, compatibility aliases and Gilded palette references.`);

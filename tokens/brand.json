@@ -1,0 +1,142 @@
+{
+  "name": "KROVIX Brand Kit",
+  "version": "1.0",
+  "publisher": "Krovix Team",
+  "archive": {
+    "filename": "KROVIX_Brand_Kit.zip",
+    "sha256": "3099b30110aa413b427cbf22cc34340c9df89ccac7226459f9ee351c257a5000"
+  },
+  "notes": [
+    "approved-concept.png is the approved raster concept.",
+    "SVG and icon exports are geometric reconstructions, not exact traces.",
+    "The brand board is a presentation, not a font or format inventory."
+  ],
+  "palette": {
+    "background": {
+      "hex": "#05080f",
+      "theme": "krovix-gilded",
+      "token": "--bg-solid"
+    },
+    "accent": {
+      "hex": "#d4b26a",
+      "theme": "krovix-gilded",
+      "token": "--accent"
+    },
+    "highlight": {
+      "hex": "#f6e7b8",
+      "theme": "krovix-gilded",
+      "token": "--grad-accent"
+    },
+    "text": {
+      "hex": "#e9edf5",
+      "theme": "krovix-gilded",
+      "token": "--text"
+    },
+    "goldShadow": {
+      "hex": "#a9823f",
+      "theme": "krovix-gilded",
+      "token": "--grad-accent"
+    }
+  },
+  "assets": [
+    {
+      "path": "assets/brand/krovix-transparent.png",
+      "sha256": "3cef9bb1ce244dc1597984adc54b998e37c1c08d5f05802789d53a9707104bbd"
+    },
+    {
+      "path": "assets/brand/krovix-transparent.svg",
+      "sha256": "832dbd4b48e7ad5d18ffa2115b51ec9607b7be69beea12b558ed8b442e84ce9b"
+    },
+    {
+      "path": "assets/brand/krovix-icon-transparent.svg",
+      "sha256": "23275324f89d84d0d5b9d2a3e519be854ef3c9892b5078e2239476fe72c59f16"
+    },
+    {
+      "path": "assets/brand/krovix-icon-512.png",
+      "sha256": "435441009c42bd679c96a1ef8cc9a153e6ea58dff9f32584f4a30c9716b1fb96"
+    },
+    {
+      "path": "assets/brand/krovix-white-monochrome.png",
+      "sha256": "439664064103a2624fba9de600213490817b4750254e169bdd3a9988d811545d"
+    },
+    {
+      "path": "assets/brand/brand-board.png",
+      "sha256": "6434294f2fbea0e65bbbcec69a52acfa7a866fd9263cb940023aa6fd0156449f"
+    },
+    {
+      "path": "assets/brand/krovix-primary-dark.svg",
+      "sha256": "90457265a6304d0399eb6db47460ef86d158e4321a09130d146bbaa6959d1dce"
+    },
+    {
+      "path": "assets/brand/krovix-horizontal.svg",
+      "sha256": "1b51e9b6a3ffd6dd1afb80f24e5991f3611053814bafff8f798bb10ad9c29e2e"
+    },
+    {
+      "path": "assets/brand/krovix-app-icon-1024.png",
+      "sha256": "9265b9999113604c7ce985e21b310a1b355b41b3c165bfc634117a751628ccec"
+    },
+    {
+      "path": "assets/brand/krovix-horizontal.png",
+      "sha256": "9b6ce54bfcb6ade35c25d65daae8699f9ed5c2c7bd241c7b5fec2cf9c42576fe"
+    },
+    {
+      "path": "assets/brand/README.txt",
+      "sha256": "9ade705e3bbcee7466d6d91b49293d2c8bb9258bdf51e7f0608fc9d9739ca7ff"
+    },
+    {
+      "path": "assets/brand/krovix-icon-128.png",
+      "sha256": "5374aaa8ef6139eba50f95a4b2c3c8531aef89c70fc3f562ce106b3db96fcaa4"
+    },
+    {
+      "path": "assets/brand/krovix-icon-dark.svg",
+      "sha256": "b5f1bc24374847f4a74bae5bfcf410ad2d312f68c1a9cf0ad4ca87bbcca5d5b2"
+    },
+    {
+      "path": "assets/brand/krovix-primary-dark.png",
+      "sha256": "980c550f40e213ba350c7fe1b0b4bf5a7b96d606daefc66b0f60f0e17c8ebff2"
+    },
+    {
+      "path": "assets/brand/krovix-gold-monochrome.svg",
+      "sha256": "24829dc2749347073db919eea6596cf9da144872832ac41356e6e6c84b1fc205"
+    },
+    {
+      "path": "assets/brand/krovix-icon-256.png",
+      "sha256": "d975d0ca7c5ba1a017ff5d2ff3c0ece1ae6958bbf3e7efca5c964116076c3f9f"
+    },
+    {
+      "path": "assets/brand/krovix-icon-dark.png",
+      "sha256": "d8921a86955f25babd12698ce24d41f4dd93ce23a8e33e4679b8bee530c12a1d"
+    },
+    {
+      "path": "assets/brand/KROVIX_Brand_Guide.pdf",
+      "sha256": "b68aeae35a6649eabc058e90e0653ae6ff1cce22d090e75ff32db55383c33310"
+    },
+    {
+      "path": "assets/brand/krovix-icon-transparent.png",
+      "sha256": "705726e9d56f479c1d06389aec374aa774c6a95d52aefca1d0c672f35eed1200"
+    },
+    {
+      "path": "assets/brand/krovix-white-monochrome.svg",
+      "sha256": "0b1c4595f2915f4f9593d3208c55040fb1722893861b79ef72974b7726c2d961"
+    },
+    {
+      "path": "assets/brand/krovix-favicon.ico",
+      "sha256": "4c426dae2014af23225ac3ea5cbfaa9123b6816d0f14d179c745a30386f387bc"
+    },
+    {
+      "path": "assets/brand/approved-concept.png",
+      "sha256": "b04b6f7be1cce9f8177d5f7850dc9cf832abfe19752b9be1a0d36512e20e9fb0"
+    },
+    {
+      "path": "assets/brand/krovix-gold-monochrome.png",
+      "sha256": "ceae19bc0ee67564cf3ad17398e999a6d0e2f91a8705d201749024f5c6cdf4b9"
+    }
+  ],
+  "compatibilityAliases": {
+    "assets/krovix-mark.png": "assets/brand/krovix-icon-transparent.png",
+    "assets/krovix-badge.png": "assets/brand/krovix-icon-dark.png",
+    "assets/krovix-gold.png": "assets/brand/krovix-gold-monochrome.png",
+    "assets/logo.svg": "assets/brand/krovix-icon-transparent.svg",
+    "assets/app-icon.png": "assets/brand/krovix-app-icon-1024.png"
+  }
+}

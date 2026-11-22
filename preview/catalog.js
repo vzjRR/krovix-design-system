@@ -36,7 +36,7 @@ function selectTheme(id, reset = true) {
     const theme = applyTheme(id, { colors: accent ? { accent } : {} });
     $('theme-select').value = id;
     $('active-name').textContent = theme.name.replace('Krovix ', '').toUpperCase();
-    $('theme-logo').src = assetUrl(theme.logo || 'assets/krovix-mark.png');
+    $('theme-logo').src = assetUrl(theme.logo || (id === 'light' ? 'assets/brand/krovix-icon-dark.png' : 'assets/brand/krovix-icon-transparent.png'));
     for (const choice of document.querySelectorAll('[data-theme-choice]')) choice.setAttribute('aria-pressed', String(choice.dataset.themeChoice === id));
     url.searchParams.set('theme', id);
     history.replaceState(null, '', url);

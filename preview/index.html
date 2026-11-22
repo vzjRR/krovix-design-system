@@ -4,7 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#05080f">
   <title>Krovix Design System</title>
+  <link rel="icon" href="../assets/brand/krovix-favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../assets/brand/krovix-icon-256.png">
   <link rel="stylesheet" href="../src/styles/index.css">
   <link rel="stylesheet" href="../src/styles/overlays.css">
   <link rel="stylesheet" href="catalog.css">
@@ -12,14 +15,14 @@
 </head>
 <body>
   <header class="catalog-head">
-    <a class="catalog-brand" href="#overview"><img src="../assets/krovix-mark.png" alt="Krovix"><span>KROVIX <small>DESIGN SYSTEM / 0.1</small></span></a>
-    <nav aria-label="Catalog"><a href="#command-deck">Command Deck</a><a href="#themes">Themes</a><a href="#components">Components</a><a href="#icons">Icons</a><a href="#tokens">Tokens</a></nav>
+    <a class="catalog-brand" href="#overview"><img src="../assets/brand/krovix-icon-transparent.png" alt="Krovix"><span>KROVIX <small>DESIGN SYSTEM / 0.2</small></span></a>
+    <nav aria-label="Catalog"><a href="#command-deck">Command Deck</a><a href="#brand">Brand</a><a href="#themes">Themes</a><a href="#components">Components</a><a href="#icons">Icons</a><a href="#tokens">Tokens</a></nav>
     <div class="catalog-tools"><label class="sr-only" for="theme-select">Color theme</label><select id="theme-select"></select><button class="btn ghost sm" id="direction" type="button" aria-pressed="false">RTL</button></div>
   </header>
   <main>
     <section class="hero" id="overview">
       <div class="hero-copy"><p class="eyebrow">KROVIX TEAM / BRAND & INTERFACE</p><h1 class="display">Built to<br>stand apart.</h1><p class="hero-description muted">Eight visual themes. One shared language.<br>Everything you need to build the next Krovix experience.</p><div class="row hero-actions"><a class="btn primary" href="#components">Explore components <span aria-hidden="true">↗</span></a><a class="btn ghost" href="#tokens">View tokens</a></div><div class="hero-counts"><span><b>08</b> themes</span><span><b>40</b> icons</span><span><b>52</b> base tokens</span></div></div>
-      <div class="hero-stage"><div class="stage-label eyebrow">INTERFACE STUDY / <span id="active-name">GILDED</span></div><div class="hero-window shell"><div class="shell-head"><div class="brand"><div class="logo has-img"><img id="theme-logo" src="../assets/krovix-mark.png" alt="Krovix mark"></div><div><h1 class="display">Krovix Studio</h1><small>A shared design language</small></div></div><span class="chip live">Ready</span></div><div class="stage-content"><div class="stage-heading"><div><p class="eyebrow">WORKSPACE</p><h2 class="display">Your next idea.</h2></div><span id="stage-icon" class="badge-lg"></span></div><p class="muted">Clear hierarchy, expressive surfaces, and a signature accent.</p><div class="stage-stats" id="stage-stats"></div><div class="stage-footer"><div class="col"><span class="faint">System status</span><span class="row"><i class="status-dot"></i> All systems ready</span></div><button class="btn primary" id="demo-action" type="button">Create project</button></div></div></div><div class="floating-note hud-card"><div class="row"><span class="badge-sm" id="note-icon"></span><b>Made for Krovix.</b></div><p class="muted">Reusable across every product.</p></div></div>
+      <div class="hero-stage"><div class="stage-label eyebrow">INTERFACE STUDY / <span id="active-name">GILDED</span></div><div class="hero-window shell"><div class="shell-head"><div class="brand"><div class="logo has-img"><img id="theme-logo" src="../assets/brand/krovix-icon-transparent.png" alt="Krovix mark"></div><div><h1 class="display">Krovix Studio</h1><small>A shared design language</small></div></div><span class="chip live">Ready</span></div><div class="stage-content"><div class="stage-heading"><div><p class="eyebrow">WORKSPACE</p><h2 class="display">Your next idea.</h2></div><span id="stage-icon" class="badge-lg"></span></div><p class="muted">Clear hierarchy, expressive surfaces, and a signature accent.</p><div class="stage-stats" id="stage-stats"></div><div class="stage-footer"><div class="col"><span class="faint">System status</span><span class="row"><i class="status-dot"></i> All systems ready</span></div><button class="btn primary" id="demo-action" type="button">Create project</button></div></div></div><div class="floating-note hud-card"><div class="row"><span class="badge-sm" id="note-icon"></span><b>Made for Krovix.</b></div><p class="muted">Reusable across every product.</p></div></div>
     </section>
     <section id="command-deck"><div class="section-head"><div><p class="eyebrow">GAME INTERFACE / OPTIONAL COMPONENTS</p><h2 class="display">Command Deck.</h2></div><p class="muted">Switch modules, try Arabic, open a dialog and replay native motion.<br>Theme controls above apply here. Reduced motion follows your OS setting.</p></div><div id="command-deck-demo"></div></section>
     <section id="themes"><div class="section-head"><div><p class="eyebrow">01 / VISUAL IDENTITIES</p><h2 class="display">Choose your atmosphere.</h2></div><p class="muted">Six signature themes, plus Classic and Light.</p></div><div id="theme-grid" class="catalog-theme-grid"></div></section>
@@ -39,9 +42,18 @@ import { applyTheme } from '@krovix/design-system';
 applyTheme('krovix-gilded', {
   root: document.querySelector('#app')
 });</code></pre></div></section>
-    <section class="brand-assets"><div><p class="eyebrow">05 / BRAND ASSETS</p><h2 class="display">The Krovix signature.</h2><p class="muted">Original marks, bundled fonts, and theme artwork.</p></div><div class="asset-list"><figure><img src="../assets/krovix-mark.png" alt="Krovix primary mark"><figcaption>Primary mark</figcaption></figure><figure><img src="../assets/krovix-badge.png" alt="Krovix badge"><figcaption>Badge</figcaption></figure><figure><img src="../assets/krovix-gold.png" alt="Krovix gold mark"><figcaption>Gold mark</figcaption></figure></div></section>
+    <section class="brand-assets" id="brand" aria-labelledby="brand-title">
+      <div class="section-head"><div><p class="eyebrow">05 / BRAND KIT V1.0</p><h2 class="display" id="brand-title">The Krovix signature.</h2><p class="muted">Gold, silver-white and dark navy. A shared identity across every Krovix product.</p></div><a class="btn ghost" href="../assets/brand/KROVIX_Brand_Guide.pdf">Brand guide (PDF)</a></div>
+      <div class="asset-list">
+        <figure class="brand-primary"><a href="../assets/brand/krovix-transparent.png" download><img src="../assets/brand/krovix-transparent.png" alt="Krovix primary logo with gold and silver-white symbol"></a><figcaption>Primary / transparent PNG</figcaption></figure>
+        <figure><a href="../assets/brand/krovix-white-monochrome.svg" download><img src="../assets/brand/krovix-white-monochrome.png" alt="Krovix white monochrome logo"></a><figcaption>White monochrome / SVG</figcaption></figure>
+        <figure><a href="../assets/brand/krovix-gold-monochrome.svg" download><img src="../assets/brand/krovix-gold-monochrome.png" alt="Krovix gold monochrome logo"></a><figcaption>Gold monochrome / SVG</figcaption></figure>
+        <figure class="brand-horizontal"><a href="../assets/brand/krovix-horizontal.png" download><img src="../assets/brand/krovix-horizontal.png" alt="Krovix horizontal logo lockup"></a><figcaption>Horizontal lockup / PNG</figcaption></figure>
+      </div>
+      <div class="brand-guidance"><p>Use the primary logo on dark backgrounds. Choose white or gold monochrome for contrast. Keep clear space around every mark and preserve its proportions.</p><p class="muted">The SVG and icon exports are geometric reconstructions of the <a href="../assets/brand/approved-concept.png">approved raster concept</a>. The <a href="../assets/brand/brand-board.png">brand board</a> is a visual presentation; the bundled font families remain the system's typography.</p><a class="btn ghost sm" href="../tokens/brand.json">Asset inventory &amp; palette</a></div>
+    </section>
   </main>
-  <footer class="catalog-footer"><span>KROVIX TEAM © 2026</span><span>DESIGN SYSTEM / V0.1.0</span><a href="https://github.com/vzjRR/krovix-design-system">GitHub ↗</a></footer>
+  <footer class="catalog-footer"><span>KROVIX TEAM © 2026</span><span>DESIGN SYSTEM / V0.2.0</span><a href="https://github.com/vzjRR/krovix-design-system">GitHub ↗</a></footer>
   <div id="feedback" role="status" aria-live="polite" class="catalog-feedback hidden"></div>
   <script type="module" src="catalog.js"></script>
   <script type="module" src="command-deck.js"></script>

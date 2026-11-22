@@ -90,11 +90,18 @@ section { padding: 64px 0; border-bottom: 1px solid var(--line); }
 .integration-box h3 { font-size: 18px; line-height: 1.5; margin: 12px 0; }
 .integration-box p.muted { font-size: 12px; line-height: 1.7; }
 pre { margin: 0; background: var(--panel); border: 1px solid var(--line); padding: 20px; border-radius: var(--radius-sm); overflow-x: auto; color: var(--accent-2); font: 11px/1.7 var(--font-mono); direction: ltr; text-align: left; }
-.brand-assets { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+.brand-assets { display: block; }
 .brand-assets p.muted { margin-top: 14px; font-size: 12px; }
-.asset-list { display: flex; align-items: center; gap: 30px; }
-.asset-list figure { text-align: center; min-width: 100px; }
-.asset-list img { width: 100px; height: 90px; object-fit: contain; }
+.asset-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.asset-list figure { margin: 0; padding: 24px; min-width: 0; text-align: center; background: #05080f; border: 1px solid var(--line-strong); border-radius: var(--radius); }
+.asset-list img { display: block; width: 100%; height: 170px; object-fit: contain; }
+.asset-list .brand-horizontal { grid-column: 1 / -1; }
+.asset-list .brand-horizontal img { height: 120px; }
+.brand-guidance { max-width: 780px; margin-top: 24px; font-size: 12px; line-height: 1.8; }
+.brand-guidance p { margin-bottom: 14px; }
+.brand-guidance a:not(.btn) { text-decoration: underline; text-underline-offset: 3px; }
+.asset-list a:focus-visible { display: block; outline: 2px solid var(--accent); outline-offset: 6px; }
+@media (max-width: 760px) { .brand-assets .asset-list { grid-template-columns: 1fr; } }
 .asset-list figcaption { margin-top: 10px; color: var(--text-faint); font: 10px var(--font-mono); }
 .catalog-footer { display: flex; justify-content: space-between; gap: 20px; padding: 26px 5vw; color: var(--text-faint); font: 10px var(--font-mono); }
 .catalog-feedback { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 20; padding: 12px 20px; border: 1px solid var(--accent-line); background: var(--bg-solid); color: var(--text); border-radius: var(--radius-sm); box-shadow: var(--shadow); font-size: 12px; }
@@ -104,3 +111,10 @@ pre { margin: 0; background: var(--panel); border: 1px solid var(--line); paddin
 @media (max-width: 480px) { .catalog-head { padding: 14px 5vw; gap: 10px; flex-wrap: wrap; } .catalog-brand small { font-size: 8px; } .catalog-tools { width: 100%; } .catalog-tools select { flex: 1; width: auto; } .hero h1 { font-size: 33px; } .icon-grid { grid-template-columns: repeat(3, 1fr); } .stage-content { padding: 18px; } .stage-footer { flex-wrap: wrap; } .hero-counts { gap: 16px; } .catalog-footer { flex-wrap: wrap; } .hero-window .brand h1 { font-size: 9px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media (max-width: 760px) { .hero-stage::before { inset: -40px 0; } }
+
+/* Preserve logo contrast independently of the selected interface theme. */
+.catalog-brand img, #command-deck-demo .kd-identity img { background: #05080f; border-radius: 6px; }
+.brand-assets .asset-list figcaption { color: #b8c2d6; }
+
+.asset-list figure { position: relative; isolation: isolate; }
+.asset-list figure > * { position: relative; z-index: 1; }

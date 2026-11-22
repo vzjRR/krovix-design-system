@@ -40,6 +40,10 @@ Lua server/client code, gameplay, NUI RPC, Event Studio state, translations, eve
 
 The older external brand artifact is referenced by the source handover, but this extraction uses the checked-in implementation as its source of truth. It does not claim to include material only present in that external artifact.
 
+## Brand Kit update (22 November 2026)
+
+Version 0.2.0 replaces the active brand marks and the five legacy asset paths with the supplied KROVIX Brand Kit v1.0. All supplied files are preserved unchanged under `assets/brand/`. `tokens/brand.json` records the archive SHA-256, individual file hashes, aliases and existing Gilded palette references. Theme colors and fonts remain unchanged. `SOURCE.json` describes the historical extraction inputs, not the current replacement artwork. See [Brand usage](brand.md) for details.
+
 ## Maintenance
 
 This separate repository is the home for reusable design work. The game repository remains unchanged and is not automatically linked. Pin package consumers to a tag or commit for repeatable builds; integrate an update into each product intentionally.

@@ -1,0 +1,3 @@
+# Keep the supplied kit byte-for-byte, including its PDF and text files.
+assets/brand/* -text
+*.pdf binary

@@ -41,7 +41,7 @@ function render() {
     if (old) cancelMotion(old);
     content.dataset.demoContent = '';
     mount(host, h('div.kd-shell', { dir: arabic ? 'rtl' : 'ltr', lang },
-        h('header.kd-identity', h('img', { src: '../assets/krovix-mark.png', alt: 'Krovix' }), h('div', h('h1', 'KROVIX'), h('small', tr('COMMAND DECK / COMPONENT STUDY', 'منصة القيادة / عرض المكونات'))), h('span.kd-controls.kd-status', tr('Demonstration', 'عرض توضيحي'))),
+        h('header.kd-identity', h('img', { src: '../assets/brand/krovix-icon-transparent.png', alt: 'Krovix' }), h('div', h('h1', 'KROVIX'), h('small', tr('COMMAND DECK / COMPONENT STUDY', 'منصة القيادة / عرض المكونات'))), h('span.kd-controls.kd-status', tr('Demonstration', 'عرض توضيحي'))),
         h('nav.kd-nav', { 'aria-label': tr('Demonstration modules', 'وحدات العرض') }, nav), content, dialog));
     animateModule(content, { direction: arabic ? 'rtl' : 'ltr' });
 }
